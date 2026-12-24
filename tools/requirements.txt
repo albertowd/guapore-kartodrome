@@ -1,0 +1,8 @@
+# The tools: python -m venv .venv, then .venv/Scripts/python -m pip install -r tools/requirements.txt (Python 3.13)
+numpy
+pillow
+shapely
+# tools/video_match and the measuring of the track from its onboard videos
+scipy
+opencv-python
+pycolmap

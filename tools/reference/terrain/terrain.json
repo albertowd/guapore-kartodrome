@@ -1,0 +1,137 @@
+{
+ "version": 1,
+ "place": {
+  "location": "tools/reference/elevation/location.json"
+ },
+ "image": {
+  "file": "tools/reference/surroundings/picture.jpg",
+  "area_x_z": [
+   [
+    -1000.0,
+    1000.0
+   ],
+   [
+    -1000.0,
+    1000.0
+   ]
+  ],
+  "metres_a_pixel": 0.25,
+  "source": "Google Maps, zoom 20, fetched 2026-12-16 (Imagery © Google)"
+ },
+ "photo": null,
+ "heights": {
+  "files": [
+   "tools/reference/elevation/heights_google-elevation_2026-12-16.json"
+  ],
+  "offset_m": 471.172
+ },
+ "buildings": {
+  "files": [],
+  "buffer_m": 10.0
+ },
+ "grid": {
+  "area_x_z": [
+   [
+    -1100.0,
+    1100.0
+   ],
+   [
+    -1100.0,
+    1100.0
+   ]
+  ],
+  "cell_m": 10.0
+ },
+ "filters": {
+  "picture_trees": {
+   "lum": 75.0,
+   "sd": 12.0
+  },
+  "photo_trees": {
+   "lum": 84.0,
+   "sd": 13.0
+  },
+  "tree_near_m": 7.0,
+  "tree_share": 0.3,
+  "over_m": 1.5,
+  "opening_m": 55.0,
+  "wide_over_m": 4.0,
+  "wide_opening_m": 250.0,
+  "fills_m": [
+   20.0,
+   40.0,
+   80.0,
+   160.0,
+   320.0
+  ],
+  "enough_a_cell": 0.16,
+  "areas": []
+ },
+ "edits": [
+  {
+   "type": "raster",
+   "name": "the made ground along the stone wall round the pit exit and the east corner (tools/east_bank.py)",
+   "file": "east_bank.npz"
+  },
+  {
+   "type": "raster",
+   "name": "the ground levelled under the big tree's bed and its wall, inside the long left before the last corner (tools/tree_bed.py)",
+   "file": "tree_bed.npz"
+  },
+  {
+   "type": "raster",
+   "name": "the lap's road at its measured heights and camber, the ground beside it and under the tyre walls, the big tree's infield and the yard behind the stone wall (tools/track_banks.py)",
+   "file": "track_banks.npz"
+  },
+  {
+   "type": "raster",
+   "name": "the dirt road behind the pit building and along the stone wall, flat from the foot of the pit building's back wall (tools/dirt_road.py)",
+   "file": "dirt_road.npz"
+  }
+ ],
+ "far": {
+  "heights": [
+   "tools/reference/elevation/heights_google-elevation_2026-12-16.json",
+   "tools/reference/elevation/heights_google-elevation_2026-12-17_30m.json",
+   "tools/reference/elevation/heights_google-elevation_2026-12-17_100m.json"
+  ],
+  "pictures": [
+   {
+    "file": "tools/reference/surroundings/far_middle.jpg",
+    "area_x_z": [
+     [
+      -2048.0,
+      2048.0
+     ],
+     [
+      -2048.0,
+      2048.0
+     ]
+    ]
+   },
+   {
+    "file": "tools/reference/surroundings/far_outer.jpg",
+    "area_x_z": [
+     [
+      -16384.0,
+      16384.0
+     ],
+     [
+      -16384.0,
+      16384.0
+     ]
+    ]
+   }
+  ],
+  "area_x_z": [
+   [
+    -16384.0,
+    16384.0
+   ],
+   [
+    -16384.0,
+    16384.0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+	"author": "Alberto Wollmann Dietrich",
+	"city": "Guaporé",
+	"country": "Brazil",
+	"description": "The kart track beside the motor-racing circuit in Guaporé, from the grid down the straight by the pit roof.",
+	"geotags": [
+		"-28.844706",
+		"-51.854079"
+	],
+	"length": "750",
+	"name": "Guaporé Kartodrome",
+	"pitboxes": "30",
+	"run": "anticlockwise",
+	"tags": [
+		"Brazil",
+		"circuit",
+		"gokart"
+	],
+	"year": "2026",
+	"width": "6",
+	"version": "0.1.0"
+}
