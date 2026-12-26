@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Assetto Corsa counts and times the laps, with their three sectors: in 0.1.0 it never counted one.
+- Wider timing lines, so a kart running wide off the road still has its lap counted.
+
 ## 0.1.0
 
 - The whole kart track, 750 m round anticlockwise, with the pit lane through the long pit building and out beside the start straight.

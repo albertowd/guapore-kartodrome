@@ -1,5 +1,5 @@
 Title: Guaporé Kartodrome
-Version: 0.1.0
+Version: 0.1.1
 Tag line: The kart track beside the motor-racing circuit in Guaporé, Brazil, with a 30-kart grid.
 
 ----- paste everything below into the description -----

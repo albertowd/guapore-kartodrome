@@ -1,6 +1,6 @@
 # Guaporé Kartodrome
 
-Version 0.1.0, by Alberto Wollmann Dietrich.
+Version 0.1.1, by Alberto Wollmann Dietrich.
 
 The kart track beside the motor-racing circuit in Guaporé, Brazil, for Assetto Corsa and BeamNG.drive.
 
