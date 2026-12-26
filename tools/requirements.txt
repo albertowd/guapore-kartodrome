@@ -6,3 +6,6 @@ shapely
 scipy
 opencv-python
 pycolmap
+# the race video (tools/race_video.py): OBS's remote control and ffmpeg
+obsws-python==1.8.1
+imageio-ffmpeg==0.8.2

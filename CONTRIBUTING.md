@@ -35,6 +35,7 @@ reads and writes it.
 | `docs/` | The README's renders in `renders` and its screenshots from the games in `screens` (used on the overtake.gg page too), the track and objects maps, and the repository's picture on GitHub, `social_preview.jpg`. |
 | `overtake/OVERTAKE.md` | The overtake.gg description, to paste into its page. |
 | `tools/` | The tools beside the editor: the maps, the README's renders, and the matching of the track to the onboard videos. See [The tools](#the-tools). |
+| `video/` | The race video's settings (`race.toml`) and the camera app the recorder puts in Assetto Corsa. See [The race video](#the-race-video). |
 | `.github/workflows/` | The Release action: lints the tools, then builds Assetto Corsa and BeamNG.drive with a release of the editor. |
 | `pyproject.toml`, `.pre-commit-config.yaml` | The tools' lint, Ruff, and the hook that runs it before every commit. See [Linting and SonarQube](#linting-and-sonarqube). |
 | `docker-compose.yml`, `sonar-project.properties` | A SonarQube server on this machine, to scan the tools' code. |
@@ -106,10 +107,33 @@ py -3.13 -m venv .venv
 | `python tools/ac_map.py` | Draws the map Assetto Corsa shows in its track map app, for each layout, into `source/track/<layout>` (`map.png` and `data/map.ini`), from the layout's fast and pit lines and its timing gates in `track.json`. Run it again when one of those changes, then build. It needs no build. |
 | `python tools/brand.py` | Draws the track's icon and logo (`source/track/ui/icon.png`, `logo.png`) from its lap, in the colours and lettering of the circuit's website, without its emblem. Run it again when the lap changes, then build. |
 | `python tools/social_preview.py [<picture>] [--x 0.5]` | Draws `docs/social_preview.jpg`, the repository's picture on GitHub, from the overview render (or the picture named) with the logo over it. |
+| `python tools/race_video.py` | Films the track's race video in Assetto Corsa and cuts it together: see [The race video](#the-race-video). |
 | `python tools/video_match/match.py`, `node tools/video_match/render.mjs` | The track rendered from an onboard video's own camera, in its own fisheye, beside the video's frame: to check the rises and falls, the kerbs and what stands round the track against the real one. Its docstring has the steps. |
 
 `tools/kn5io.py` reads the build's kn5 models. The map tools are Techspeed Farroupilha's (and, before it, Techspeed
 Velopark's), made to fit Guaporé's names.
+
+## The race video
+
+A video of about two minutes for the track's page: a grid of 10 karts racing from the afternoon into the night, filmed in
+Assetto Corsa in 4K HDR at 60 frames per second, with the track's name and version over the start.
+`python tools/race_video.py` makes all of it, in four steps that also run on their own (`plan`, `record`, `compose`, `check`):
+
+- `video/race.toml` is what is the track's own: the kart and how many race, the words over the film, the hours, and where
+  the cameras stand along the lap. `plan` draws them on the lap, `build/video/race/plan.png`.
+- `record` films every shot in one race, with OBS (about 8 minutes: leave the computer alone), then draws a sheet of
+  them, `build/video/race/takes/<take>.jpg`. `--only late,night` films just those again. It names any shot
+  that was too much for the graphics card (a low sun over many trees): film that one again a step lower,
+  `record --only dusk --dlss 0.5`.
+- Look at the sheet. `build/video/race/edit.toml` says which take of each shot is used, and which part of it: change it
+  where a kart comes late or a post is in the way, then run `compose` again.
+- `check` prints the film's length, loudness and any repeated frames, and draws a sheet of it, `film.jpg`.
+
+It needs the Techspeed Kart repository beside this one (`../techspeed-kart`, or `KART_REPO`: its tools drive OBS and the
+game), the track and the kart installed in Assetto Corsa with Custom Shaders Patch, and OBS open with its WebSocket server
+on and a scene showing the whole 4K HDR screen. The game's and OBS's settings are put back after. The version in the
+film is the changelog's newest: film it after building and installing the release. The script is the same in every
+Techspeed track and Guaporé Kartodrome: a change to it goes into all four.
 
 ## Linting and SonarQube
 
