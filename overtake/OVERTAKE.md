@@ -10,6 +10,8 @@ The kart track beside the motor-racing circuit in Guaporé, Brazil, built for go
 
 [SCREENSHOT: ../docs/renders/1-overview.jpg]
 
+[MEDIA=youtube]1e6Dz82hI8w[/MEDIA]
+
 [HEADING=2]Layouts[/HEADING]
 
 [TABLE]

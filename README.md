@@ -6,6 +6,12 @@ The kart track beside the motor-racing circuit in Guaporé, Brazil, made with th
 BeamNG.drive: the road's rises, falls and lean measured from videos of the real one, with the long pit building, the race
 control and the tyre walls where they stand.
 
+## Video
+
+[![A Christmas race at Guaporé Kartodrome 0.1.0, in Assetto Corsa](https://img.youtube.com/vi/1e6Dz82hI8w/hqdefault.jpg)](https://youtu.be/1e6Dz82hI8w)
+
+A Christmas race of 10 Techspeed Karts at Guaporé Kartodrome 0.1.0, in Assetto Corsa, [on YouTube](https://youtu.be/1e6Dz82hI8w).
+
 ## Renders
 
 The track as the Top Race Editor renders it from the Assetto Corsa build, the same in every game.
